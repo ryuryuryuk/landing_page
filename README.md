@@ -1,36 +1,45 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Kelly Landing Page
+
+Kelly의 개인 브랜딩 랜딩페이지. 개발, 튜터링, AI 서비스, 콘텐츠 활동을 한 페이지에서 보여주는 포트폴리오 사이트입니다.
+
+## Tech Stack
+
+- **Framework:** Next.js 16 (App Router, TypeScript)
+- **Styling:** Tailwind CSS
+- **Animation:** Framer Motion
+- **Icons:** Lucide React + Custom SVG
+- **Form:** Formspree
+- **Deploy:** Vercel
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+http://localhost:3000 에서 확인할 수 있습니다.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 페이지 구성
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| 섹션 | 설명 |
+|------|------|
+| **Hero** | 이름, 태그라인, 프로필 이미지, CTA 버튼 |
+| **About** | 자기소개, 키워드 태그, 수치 카드 (2x2) |
+| **Portfolio** | Bento Grid 레이아웃 — 사주비서, 과외, 개발, 유튜브 |
+| **Skills** | 기술 스택 칩 (10개) |
+| **Contact** | 연락 폼 + 이메일 + SNS 링크 |
+| **Footer** | 저작권 + SNS 아이콘 |
 
-## Learn More
+## 디자인
 
-To learn more about Next.js, take a look at the following resources:
+- **테마:** Precision Dark (Linear.app 참고)
+- **컬러:** 다크 배경 (#09090B) + 인디고 포인트 (#6366F1)
+- **폰트:** Outfit (영문 제목) + Noto Sans KR (한글 본문) + JetBrains Mono (라벨)
+- **반응형:** 모바일 퍼스트 (768px / 1024px 브레이크포인트)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 커스터마이징
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **콘텐츠:** 각 섹션 컴포넌트(`src/components/sections/`)에서 텍스트, 링크 수정
+- **Formspree:** `Contact.tsx`의 `YOUR_FORM_ID`를 실제 Formspree ID로 교체
+- **도메인:** `sitemap.ts`, `robots.ts`의 URL을 실제 도메인으로 변경
